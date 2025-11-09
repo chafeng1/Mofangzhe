@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>垄界电竞</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 首页 -->
+    <div id="home-page" class="page active">
+        <div class="header-banner">
+            <img src="header-banner.jpg" alt="护航认准！千万撤离向限打！">
+        </div>
+        
+        <div class="platform-info">
+            <span class="platform-name">圣界电竞</span>
+            <span class="platform-tag">ALF</span>
+        </div>
+
+        <div class="function-grid">
+            <div class="func-item">
+                <div class="func-icon">🏆</div>
+                <div class="func-text">打手排行榜</div>
+            </div>
+            <div class="func-item">
+                <div class="func-icon">💼</div>
+                <div class="func-text">成为营销</div>
+            </div>
+            <div class="func-item">
+                <div class="func-icon">📢</div>
+                <div class="func-text">平台公告</div>
+            </div>
+            <div class="func-item">
+                <div class="func-icon">👥</div>
+                <div class="func-text">加入群聊</div>
+            </div>
+        </div>
+
+        <div class="section-title">推荐商品</div>
+        
+        <div class="product-card">
+            <div class="product-badge">保底456W</div>
+            <img src="product-image.jpg" alt="保底456W商品" class="product-image">
+            <div class="product-title">八成打 人保一份</div>
+            <div class="product-desc">邮储意一个小盒+10w保底！</div>
+            <div class="product-tag">绝密保底单</div>
+            <div class="product-platform">至界申竞</div>
+            <div class="product-price">
+                <span class="price-main">保底456W</span>
+                <span class="price-amount">￥75.88</span>
+            </div>
+            <div class="product-sales">销量：0</div>
+        </div>
+    </div>
+
+    <!-- 全部/分类页面 -->
+    <div id="category-page" class="page">
+        <div class="page-header">全部分类</div>
+        <div class="category-list">
+            <div class="category-item active">体验单</div>
+            <div class="category-item">保底单</div>
+            <div class="category-item">测试勿拍</div>
+            <div class="category-item">¥0.01</div>
+        </div>
+        <div class="sales-info">销量: 0</div>
+    </div>
+
+    <!-- 聊天页面 -->
+    <div id="chat-page" class="page">
+        <div class="page-header">聊天列表 - 三角洲护航</div>
+        <div class="chat-container">
+            <div class="empty-chat">
+                <div class="empty-icon">💬</div>
+                <div class="empty-text">暂无聊天记录</div>
+                <div class="empty-subtext">与打手开始对话吧</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 个人中心页面 -->
+    <div id="profile-page" class="page">
+        <div class="profile-header">
+            <div class="user-info">
+                <div class="username">用户yylbs</div>
+                <div class="login-status">已登录</div>
+            </div>
+            <div class="edit-profile">编辑资料</div>
+        </div>
+
+        <div class="order-section">
+            <div class="section-title">我的订单</div>
+            <div class="order-tabs">
+                <div class="order-tab">待付款</div>
+                <div class="order-tab">进行中</div>
+                <div class="order-tab">已完成</div>
+                <div class="order-tab active">全部订单</div>
+            </div>
+        </div>
+
+        <div class="function-section">
+            <div class="section-title">常用功能</div>
+            <div class="function-list">
+                <div class="func-list-item">
+                    <span class="func-checkbox unchecked">□</span>
+                    <span class="func-name">账户钱包</span>
+                </div>
+                <div class="func-list-item">
+                    <span class="func-checkbox unchecked">□</span>
+                    <span class="func-name">打手认证</span>
+                </div>
+                <div class="func-list-item">
+                    <span class="func-checkbox checked">✓</span>
+                    <span class="func-name">成为管事</span>
+                </div>
+                <div class="func-list-item">
+                    <span class="func-checkbox unchecked">□</span>
+                    <span class="func-name">我的发单</span>
+                </div>
+                <div class="func-list-item">
+                    <span class="func-checkbox unchecked">□</span>
+                    <span class="func-name">联系客服</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="bottom-nav">
+        <div class="nav-item active" data-page="home-page">
+            <div class="nav-icon">🏠</div>
+            <div class="nav-text">首页</div>
+        </div>
+        <div class="nav-item" data-page="category-page">
+            <div class="nav-icon">📁</div>
+            <div class="nav-text">全部</div>
+        </div>
+        <div class="nav-item" data-page="chat-page">
+            <div class="nav-icon">💬</div>
+               <div class="nav-text">聊天</div>
+        </div>
+        <div class="nav-item" data-page="profile-page">
+            <div class="nav-icon">👤</div>
+            <div class="nav-text">我的</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
